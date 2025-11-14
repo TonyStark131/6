@@ -1,0 +1,97 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.7 Chrome/138.0.7204.251 Electron/37.7.1 Safari/537.36" version="28.2.7">
+  <diagram name="Страница — 1" id="CyXD10RcGMyUhmA2Kq2a">
+    <mxGraphModel dx="2765" dy="1193" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="new_lead" value="Новый лид&lt;div&gt;получение контакта&lt;/div&gt;&lt;div&gt;первичная обработка&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="200" width="150" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="t8" value="process" style="endArrow=classic;html=1;rounded=0;" parent="1" source="new_lead" target="processing" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="processing" value="Обработка&lt;div&gt;квалификация&lt;/div&gt;&lt;div&gt;сегментация&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="300" y="200" width="150" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="t9" value="qualified" style="endArrow=classic;html=1;rounded=0;" parent="1" source="processing" target="qualified" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t10" value="notQualified" style="endArrow=classic;html=1;rounded=0;" parent="1" source="processing" target="not_qualified" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qualified" value="Квалифицирован&lt;div&gt;назначение менеджеру&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="60" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="not_qualified" value="Не квалифицирован&lt;div&gt;уточнение данных&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="540" y="320" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="t11" value="assign" style="endArrow=classic;html=1;rounded=0;" parent="1" source="qualified" target="in_work" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t12" value="discard" style="endArrow=classic;html=1;rounded=0;" parent="1" source="not_qualified" target="discarded" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="in_work" value="В работе у менеджера&lt;div&gt;контакты&lt;/div&gt;&lt;div&gt;переговоры&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="750" y="50" width="150" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="discarded" value="Отсеянные&lt;div&gt;архивация&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="827" y="320" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="t13" value="success" style="endArrow=classic;html=1;rounded=0;" parent="1" source="in_work" target="client" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t14" value="failure" style="endArrow=classic;html=1;rounded=0;" parent="1" source="in_work" target="refused" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="Клиент&lt;div&gt;обслуживание&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1010" y="50" width="150" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="refused" value="Отказ&lt;div&gt;анализ причин отказа&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="980" y="210" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="t15" value="makeRepeatPurchase" style="endArrow=classic;html=1;rounded=0;" parent="1" source="client" target="loyal_client" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="loyal_client" value="Лояльный клиент&lt;div&gt;специальные предложения&lt;/div&gt;&lt;div&gt;реферальная программа&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="50" width="150" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="MQZpuM0bi1hujM4lg-Dn-4" value="" style="ellipse;fillColor=strokeColor;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="235" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MQZpuM0bi1hujM4lg-Dn-5" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="MQZpuM0bi1hujM4lg-Dn-4" target="new_lead">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="380" as="sourcePoint" />
+            <mxPoint x="170" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MQZpuM0bi1hujM4lg-Dn-6" value="" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="345" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MQZpuM0bi1hujM4lg-Dn-7" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="discarded" target="MQZpuM0bi1hujM4lg-Dn-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1150" y="420" as="sourcePoint" />
+            <mxPoint x="1250" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MQZpuM0bi1hujM4lg-Dn-8" value="" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" vertex="1" parent="1">
+          <mxGeometry x="1211" y="235" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MQZpuM0bi1hujM4lg-Dn-9" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="refused" target="MQZpuM0bi1hujM4lg-Dn-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1150" y="290" as="sourcePoint" />
+            <mxPoint x="1210" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MQZpuM0bi1hujM4lg-Dn-10" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="loyal_client">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1330" y="170" as="sourcePoint" />
+            <mxPoint x="1582.5" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MQZpuM0bi1hujM4lg-Dn-11" value="" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" vertex="1" parent="1">
+          <mxGeometry x="1580" y="85" width="30" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

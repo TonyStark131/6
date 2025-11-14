@@ -1,0 +1,76 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.7 Chrome/138.0.7204.251 Electron/37.7.1 Safari/537.36" version="28.2.7">
+  <diagram name="Страница — 1" id="nLNExpxxELoIE7OULXhO">
+    <mxGraphModel dx="1853" dy="1801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ad_draft" value="Черновик&amp;nbsp;&lt;div&gt;создание,написание текста подбор изображений&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="70" y="200" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="t16" value="submit" style="endArrow=classic;html=1;rounded=0;" parent="1" source="ad_draft" target="ad_moderation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_moderation" value="На модерации&amp;nbsp;&lt;div&gt;проверка соответствия правилам&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="210" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="t17" value="approve" style="endArrow=classic;html=1;rounded=0;" parent="1" source="ad_moderation" target="published" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t18" value="reject" style="endArrow=classic;html=1;rounded=0;" parent="1" source="ad_moderation" target="needs_correction" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="published" value="Опубликовано&amp;nbsp;&lt;div&gt;показ&amp;nbsp;&lt;/div&gt;&lt;div&gt;сбор статистики&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="70" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="needs_correction" value="Требует правок исправление ошибок" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="610" y="340" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="t19" value="resubmit" style="endArrow=classic;html=1;rounded=0;" parent="1" source="needs_correction" target="ad_moderation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t20" value="optimize" style="endArrow=classic;html=1;rounded=0;" parent="1" source="published" target="optimization" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="optimization" value="Оптимизация A B тестирование корректировка ставок" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="890" y="80" width="150" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="t21" value="applyChanges" style="endArrow=classic;html=1;rounded=0;" parent="1" source="optimization" target="published" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t22" value="pause" style="endArrow=classic;html=1;rounded=0;" parent="1" source="published" target="paused_ad" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paused_ad" value="Приостановлено&amp;nbsp;&lt;div&gt;анализ эффективности&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="880" y="-140" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="t23" value="resume" style="endArrow=classic;html=1;rounded=0;" parent="1" source="paused_ad" target="published" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t24" value="stop" style="endArrow=classic;html=1;rounded=0;" parent="1" source="paused_ad" target="completed_ad" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="completed_ad" value="Завершено&amp;nbsp;&lt;div&gt;финальный отчет архивация&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1120" y="20" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="UzLBKWZ3YodXvtZjdfz9-4" value="" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="45" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="UzLBKWZ3YodXvtZjdfz9-5" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="completed_ad" target="UzLBKWZ3YodXvtZjdfz9-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1440" y="-80" as="sourcePoint" />
+            <mxPoint x="1560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UzLBKWZ3YodXvtZjdfz9-6" value="" style="ellipse;fillColor=strokeColor;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-20" y="235" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="UzLBKWZ3YodXvtZjdfz9-7" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="UzLBKWZ3YodXvtZjdfz9-6" target="ad_draft">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="290" y="140" as="sourcePoint" />
+            <mxPoint x="360" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

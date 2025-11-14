@@ -1,0 +1,79 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.7 Chrome/138.0.7204.251 Electron/37.7.1 Safari/537.36" version="28.2.7">
+  <diagram name="Страница — 1" id="vEcF5SRMQE_jC3j7OAqK">
+    <mxGraphModel dx="1556" dy="947" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="draft" value="Черновик:&lt;div&gt;создание&lt;/div&gt;&lt;div&gt;настройка параметров&lt;/div&gt;&lt;div&gt;сохранение&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="250" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" value="submit" style="endArrow=classic;html=1;rounded=0;" parent="1" source="draft" target="moderation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="moderation" value="На модерации&lt;div&gt;проверка контента&lt;/div&gt;&lt;div&gt;верификация бюджета&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="540" y="250" width="150" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="approve" style="endArrow=classic;html=1;rounded=0;" parent="1" source="moderation" target="active" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" value="reject" style="endArrow=classic;html=1;rounded=0;" parent="1" source="moderation" target="rejected" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="active" value="Активная&lt;div&gt;показ рекламы&lt;/div&gt;&lt;div&gt;сбор метрик&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="750" y="160" width="150" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="rejected" value="Отклонена&lt;div&gt;анализ причин отказа&lt;/div&gt;&lt;div&gt;архивация&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="750" y="360" width="150" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" value="pause" style="endArrow=classic;html=1;rounded=0;" parent="1" source="active" target="paused" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paused" value="Приостановлена&lt;div&gt;анализ эффективности&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1000" y="60" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" value="resume" style="endArrow=classic;html=1;rounded=0;" parent="1" source="paused" target="active" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t6" value="complete" style="endArrow=classic;html=1;rounded=0;" parent="1" source="active" target="completed" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="completed" value="Завершена&lt;div&gt;формирование отчета&lt;/div&gt;&lt;div&gt;архивация&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1150" y="170" width="150" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="archive" value="Архив&lt;div&gt;хранение данных&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1150" y="370" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="t7" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" source="rejected" target="archive" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oZSeDzFPuJ7ElAk2VqtL-1" value="" style="ellipse;fillColor=strokeColor;html=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="295" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oZSeDzFPuJ7ElAk2VqtL-2" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="oZSeDzFPuJ7ElAk2VqtL-1" target="draft">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="550" as="sourcePoint" />
+            <mxPoint x="550" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oZSeDzFPuJ7ElAk2VqtL-3" value="" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="205" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oZSeDzFPuJ7ElAk2VqtL-4" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="completed" target="oZSeDzFPuJ7ElAk2VqtL-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1480" y="320" as="sourcePoint" />
+            <mxPoint x="1730" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oZSeDzFPuJ7ElAk2VqtL-5" value="" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="395" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oZSeDzFPuJ7ElAk2VqtL-6" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="archive" target="oZSeDzFPuJ7ElAk2VqtL-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1480" y="330" as="sourcePoint" />
+            <mxPoint x="1560" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
